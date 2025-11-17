@@ -15,7 +15,10 @@
   },
   "cursor_shape": "block",
   "cursor_blink": false,
-  "buffer_font_family": ".ZedMono",
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+  "buffer_font_features": {
+    "calt": true
+  },
   "icon_theme": "Catppuccin Mocha",
   "base_keymap": "VSCode",
   "ui_font_size": 16.0,
